@@ -13,7 +13,7 @@
 <td><a href="https://github.com/noeljj77/SilhouDex"><img src="assets/p3.svg" alt="SilhouDex" width="290"></a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/noeljj77/FinPath"><img src="assets/p4.svg" alt="FinPath" width="290"></a></td>
+<td><a href="https://github.com/noeljj77/NoQueue"><img src="assets/p-noqueue.svg" alt="NoQueue" width="290"></a></td>
 <td><a href="https://github.com/noeljj77/digital-twin-wdn-genai"><img src="assets/p5.svg" alt="Digital Twin WDN" width="290"></a></td>
 <td><a href="https://github.com/noeljj77/realtime-fraud-platform"><img src="assets/p6.svg" alt="Fraud Platform" width="290"></a></td>
 </tr>
