@@ -1,41 +1,14 @@
-<div align="center">
+<p><picture><source media="(max-width: 600px)" srcset="assets/header-m.svg"><img src="assets/header.svg" alt="Noel John Jacob, noeljj77" width="100%" align="top"></picture></p>
 
-<img src="assets/header.svg" alt="Noel John Jacob, noeljj77" width="100%">
+<p><picture><source media="(max-width: 600px)" srcset="assets/projects-m.svg"><img src="assets/projects.svg" alt="Projects" width="100%" align="top"></picture>
+<a href="https://github.com/noeljj77/NoDrobe"><picture><source media="(max-width: 600px)" srcset="assets/p-nodrobe-m.svg"><img src="assets/p-nodrobe.svg" alt="NoDrobe: Plans outfits from clothes you already own. React, TypeScript, Supabase, ONNX Runtime." width="78%" align="top"></picture></a><a href="https://no-drobe.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/p-nodrobe-live-m.svg"><img src="assets/p-nodrobe-live.svg" alt="Open NoDrobe" width="22%" align="top"></picture></a>
+<a href="https://github.com/noeljj77/NoQueue"><picture><source media="(max-width: 600px)" srcset="assets/p-noqueue-m.svg"><img src="assets/p-noqueue.svg" alt="NoQueue: A private shelf for films, series and anime. React, TypeScript, Supabase, PostgreSQL." width="78%" align="top"></picture></a><a href="https://no-queue-omega.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/p-noqueue-live-m.svg"><img src="assets/p-noqueue-live.svg" alt="Open NoQueue" width="22%" align="top"></picture></a>
+<a href="https://github.com/noeljj77/SilhouDex"><picture><source media="(max-width: 600px)" srcset="assets/p-silhoudex-m.svg"><img src="assets/p-silhoudex.svg" alt="SilhouDex: Guess the daily Pokémon by its shadow. React, TypeScript, Firebase." width="78%" align="top"></picture></a><a href="https://noeljj77.github.io/SilhouDex/"><picture><source media="(max-width: 600px)" srcset="assets/p-silhoudex-live-m.svg"><img src="assets/p-silhoudex-live.svg" alt="Play SilhouDex" width="22%" align="top"></picture></a>
+<a href="https://github.com/noeljj77/SideTracked"><picture><source media="(max-width: 600px)" srcset="assets/p-sidetracked-m.svg"><img src="assets/p-sidetracked.svg" alt="SideTracked: Turns Wikipedia into a map you can wander. React, TypeScript, d3-force." width="78%" align="top"></picture></a><a href="https://side-tracked.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/p-sidetracked-live-m.svg"><img src="assets/p-sidetracked-live.svg" alt="Open SideTracked" width="22%" align="top"></picture></a>
+<a href="https://github.com/noeljj77/RepInspect"><picture><source media="(max-width: 600px)" srcset="assets/p-repinspect-m.svg"><img src="assets/p-repinspect.svg" alt="RepInspect: Answers questions about a repo, citing exact lines. Python, FastAPI, React, FAISS." width="100%" align="top"></picture></a>
+<a href="https://github.com/noeljj77/realtime-fraud-platform"><picture><source media="(max-width: 600px)" srcset="assets/p-realtime-fraud-platform-m.svg"><img src="assets/p-realtime-fraud-platform.svg" alt="Fraud Platform: Scores payment fraud and risk in real time. Python, Redis, MongoDB, Neo4j." width="100%" align="top"></picture></a></p>
 
-<br>
+<p><picture><source media="(max-width: 600px)" srcset="assets/skills-m.svg"><img src="assets/skills.svg" alt="Skills. Frontend: React, TypeScript, JavaScript, Tailwind CSS, Vite, d3-force. Backend: Python, FastAPI, Node.js, Supabase, Firebase. Databases: PostgreSQL, MySQL, Redis, MongoDB, Neo4j. AI: Gemini, RAG, FAISS, tree-sitter, ONNX Runtime. Tooling: Git, Docker, Playwright, Vitest, Pytest." width="100%" align="top"></picture></p>
 
-<img src="assets/t-projects.svg" alt="Projects" width="100%">
-
-<table>
-<tr>
-<td><a href="https://github.com/noeljj77/RepInspect"><img src="assets/p1.svg" alt="RepInspect" width="290"></a></td>
-<td><a href="https://github.com/noeljj77/SideTracked"><img src="assets/p2.svg" alt="SideTracked" width="290"></a></td>
-<td><a href="https://github.com/noeljj77/SilhouDex"><img src="assets/p3.svg" alt="SilhouDex" width="290"></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/noeljj77/NoQueue"><img src="assets/p-noqueue.svg" alt="NoQueue" width="290"></a></td>
-<td><a href="https://github.com/noeljj77/digital-twin-wdn-genai"><img src="assets/p5.svg" alt="Digital Twin WDN" width="290"></a></td>
-<td><a href="https://github.com/noeljj77/realtime-fraud-platform"><img src="assets/p6.svg" alt="Fraud Platform" width="290"></a></td>
-</tr>
-</table>
-
-
-<img src="assets/t-skills.svg" alt="Skills" width="100%">
-
-<table>
-<tr>
-<td><img src="assets/s1.svg" alt="Frontend: React, TypeScript, JavaScript, Vite, Tailwind CSS, d3-force, HTML and CSS" width="440"></td>
-<td><img src="assets/s2.svg" alt="Backend: Python, FastAPI, Node.js, PostgreSQL, MySQL, Redis, MongoDB, Neo4j" width="440"></td>
-</tr>
-<tr>
-<td><img src="assets/s3.svg" alt="AI and data: Gemini, LLMs, RAG, FAISS, tree-sitter, generative AI" width="440"></td>
-<td><img src="assets/s4.svg" alt="Tooling: Git, Docker, Firebase, Playwright, Vitest" width="440"></td>
-</tr>
-</table>
-
-
-<img src="assets/t-contact.svg" alt="Contact" width="100%">
-
-<a href="https://www.linkedin.com/in/noel-john-jacob/"><img src="assets/c-linkedin.svg" alt="LinkedIn" width="25%"></a><a href="https://www.instagram.com/no.eeelll/"><img src="assets/c-instagram.svg" alt="Instagram" width="25%"></a><a href="https://github.com/noeljj77"><img src="assets/c-github.svg" alt="GitHub" width="25%"></a><a href="mailto:noeljohnjacob77@gmail.com"><img src="assets/c-email.svg" alt="Email" width="25%"></a>
-
-</div>
+<p><picture><source media="(max-width: 600px)" srcset="assets/contact-m.svg"><img src="assets/contact.svg" alt="Contact. Reach out for projects, collabs or a quick hello." width="100%" align="top"></picture>
+<a href="https://www.linkedin.com/in/noel-john-jacob/"><picture><source media="(max-width: 600px)" srcset="assets/c-linkedin-m.svg"><img src="assets/c-linkedin.svg" alt="LinkedIn" width="25%" align="top"></picture></a><a href="https://www.instagram.com/no.eeelll/"><picture><source media="(max-width: 600px)" srcset="assets/c-instagram-m.svg"><img src="assets/c-instagram.svg" alt="Instagram" width="25%" align="top"></picture></a><a href="https://github.com/noeljj77"><picture><source media="(max-width: 600px)" srcset="assets/c-github-m.svg"><img src="assets/c-github.svg" alt="GitHub" width="25%" align="top"></picture></a><a href="mailto:noeljohnjacob77@gmail.com"><picture><source media="(max-width: 600px)" srcset="assets/c-email-m.svg"><img src="assets/c-email.svg" alt="Email" width="25%" align="top"></picture></a></p>
