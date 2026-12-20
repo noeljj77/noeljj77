@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 600px)" srcset="img/night-m.svg"><img src="img/night.svg" alt="Noel John Jacob, noeljj77. Rayquaza flies past the moon while Gengar and Mudkip stand by a lake at night." width="100%" align="top"></picture>
+<picture><source media="(max-width: 600px)" srcset="img/moonrise-m.svg"><img src="img/moonrise.svg" alt="Noel John Jacob, noeljj77. A shiny Rayquaza flies past the moon while a trainer and Gengar watch from the shore of a lake at night." width="100%" align="top"></picture>
 
 <h3><picture><source media="(prefers-color-scheme: light)" srcset="img/h-projects-light.svg"><img src="img/h-projects-dark.svg" alt="Projects" width="164" height="24"></picture></h3>
 
