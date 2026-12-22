@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 640px), (min-width: 768px) and (max-width: 900px)" srcset="img/nightlake-m.svg"><img src="img/nightlake.svg" alt="Noel John Jacob, noeljj77. A shiny Rayquaza flies past the moon while a trainer and Gengar watch from the shore of a lake at night." width="100%" align="top"></picture>
+<picture><source media="(max-width: 640px), (min-width: 768px) and (max-width: 900px)" srcset="img/nightlake-duo-m.svg"><img src="img/nightlake-duo.svg" alt="Noel John Jacob, noeljj77. A shiny Rayquaza flies past the moon while a trainer and Gengar watch it from the shore of a lake at night." width="100%" align="top"></picture>
 
 <a href="https://noeljj77.github.io/portfolio/"><picture><source media="(max-width: 640px), (min-width: 768px) and (max-width: 900px)" srcset="img/portfolio-m.svg"><img src="img/portfolio.svg" alt="Portfolio (live): My projects as a Pokédex, plus a small pixel town to explore." width="100%" align="top"></picture></a>
 
